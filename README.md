@@ -1,0 +1,1 @@
+# AutoRefactor\n\n**AutoRefactor: Firmware Modernization Agent - Specialized agentic workflow using Cursor and Copilot+ to autonomously refactor legacy semiconductor device scripts.**\n\n## Tech Stack\n- Python\n- TypeScript\n- Cursor\n- Copilot+\n- AST\n
